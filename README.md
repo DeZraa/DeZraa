@@ -6,7 +6,7 @@ scripted, voiced, animated and edited solo, with an AI-assisted workflow.
 
 ## What I do
 - 🎬 Animated storytelling: scriptwriting, voice-over, animation, editing
-- 🤖 AI production workflow: Midjourney, Gemini, Claude
+- 🤖 AI-assisted production workflow
 - 🌐 Web: WordPress and AI-assisted coded websites for clients
 - 🛠 Tools: Premiere Pro, After Effects, Photoshop, CapCut, Python
 
