@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Reza 👋
 
-<!--
-**DeZraa/DeZraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital artist and animator based in Tehran. I create animated true-story
+videos as [@rezatells](https://www.youtube.com/@rezatells) — researched,
+scripted, voiced, animated and edited solo, with an AI-assisted workflow.
 
-Here are some ideas to get you started:
+## What I do
+- 🎬 Animated storytelling: scriptwriting, voice-over, animation, editing
+- 🤖 AI production workflow: Midjourney, Gemini, Claude
+- 🌐 Web: WordPress and AI-assisted coded websites for clients
+- 🛠 Tools: Premiere Pro, After Effects, Photoshop, CapCut, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+- B.Sc. in Computer Engineering (Information Technology)
+- Video and social media work at Rozzet Studio since 2019
+- Built client websites including rozzetstudio.com and rozzetkids.ir
